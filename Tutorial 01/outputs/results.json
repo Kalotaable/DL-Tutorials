@@ -1,0 +1,179 @@
+{
+  "versions": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scikit-learn": "1.10.0"
+  },
+  "data_source": "UCI repository",
+  "train_flowers": 112,
+  "train_setosa": 36,
+  "test_flowers": 38,
+  "test_setosa": 14,
+  "sklearn_perceptron_test_accuracy": 1.0,
+  "own_perceptron": {
+    "errors_per_pass": [
+      5,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "weights": [
+      0.02,
+      0.016,
+      0.068,
+      -0.122,
+      -0.06599999999999999
+    ],
+    "test_accuracy": 1.0
+  },
+  "task2_sigmoid_labels_1_-1": {
+    "errors_per_pass": [
+      37,
+      36,
+      36,
+      36,
+      36,
+      36,
+      36,
+      36,
+      36,
+      36
+    ],
+    "weights": [
+      -4.0120220301944025,
+      -29.785023371334884,
+      -9.505237733384348,
+      -32.170569912397696,
+      -11.996113174917557
+    ],
+    "weights_after_50_passes": [
+      -20.012022030194775,
+      -148.62502337133427,
+      -47.385237733385026,
+      -160.650569912399,
+      -59.91611317491813
+    ],
+    "largest_output_on_training_set": 2.2973218909733153e-86,
+    "test_predictions": [
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    "test_accuracy": 0.631578947368421
+  },
+  "task3_sigmoid_labels_1_0": {
+    "errors_per_pass": [
+      28,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "weights": [
+      0.18664784449725497,
+      0.2957126140885569,
+      0.9657289814323682,
+      -1.5267676062240665,
+      -0.7083421280898978
+    ],
+    "test_accuracy": 1.0
+  },
+  "task3_step_labels_1_0": {
+    "errors_per_pass": [
+      5,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "test_accuracy": 1.0
+  },
+  "task1_examples": {
+    "typical setosa": true,
+    "typical versicolor": false,
+    "typical virginica": false
+  },
+  "summary": [
+    {
+      "model": "scikit-learn Perceptron",
+      "activation": "step",
+      "labels": "1 / -1",
+      "test accuracy": 100.0
+    },
+    {
+      "model": "our Perceptron (tutorial)",
+      "activation": "step",
+      "labels": "1 / -1",
+      "test accuracy": 100.0
+    },
+    {
+      "model": "Task 2",
+      "activation": "sigmoid",
+      "labels": "1 / -1",
+      "test accuracy": 63.2
+    },
+    {
+      "model": "Task 2 + Task 3",
+      "activation": "sigmoid",
+      "labels": "1 / 0",
+      "test accuracy": 100.0
+    },
+    {
+      "model": "Task 3 with the step function",
+      "activation": "step",
+      "labels": "1 / 0",
+      "test accuracy": 100.0
+    }
+  ]
+}

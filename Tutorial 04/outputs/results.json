@@ -1,0 +1,22 @@
+{
+  "versions": {
+    "tensorflow": "2.22.1",
+    "keras": "3.16.0"
+  },
+  "source_image": "china.jpg",
+  "array_shape": [
+    1,
+    427,
+    640,
+    3
+  ],
+  "images_generated": 40,
+  "files_in_folder": 40,
+  "first_file": "augmented_01.jpg",
+  "last_file": "augmented_40.jpg",
+  "distinct_images": 40,
+  "file_sizes_kb_min_max": [
+    86.4,
+    152.9
+  ]
+}
